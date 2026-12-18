@@ -1,0 +1,54 @@
+<h1 align="center">Hi, I'm Akash Kumar Sorkar</h1>
+<h3 align="center">Founder & Full-Stack Developer · Android · APIs · Telegram Bots</h3>
+
+<p align="center">
+  Independent developer from Bangladesh building practical web and mobile products, automation tools, and software experiments.
+</p>
+
+<p align="center">
+  <a href="https://atvsports.site/">ATV Sports</a> ·
+  <a href="https://t.me/qliker1">Telegram</a>
+</p>
+
+## About
+
+I turn ideas into working digital products—from responsive web apps and Android applications to Telegram bots, API integrations, and interactive projects. I enjoy learning by building, solving practical problems, and improving products through thoughtful engineering.
+
+- Founder and independent software developer
+- Built and explored 20+ software and digital-product projects
+- Interested in open source, AI, and emerging technologies
+- Open to thoughtful collaborations and interesting product ideas
+
+## Selected projects
+
+### [SkyTube](https://github.com/akashplaypoint-dot/skytube)
+Android media application with search, playback, playlists, download management, and a built-in browser. Built with Android, Gradle, Media3, and related Android libraries.
+
+### [Galaxy War Payment Bot](https://github.com/akashplaypoint-dot/galaxy-war-payment-bot)
+Telegram payment-verification and rewards-management bot with Google Play order verification, wallet and transaction tracking, and admin tools. Built with Python, aiogram, SQLite, and the Google Play Developer API.
+
+### [Xgram Messenger](https://github.com/akashplaypoint-dot/xgram)
+Android messaging application project based on the Telegram Android open-source codebase. See the repository for setup requirements and applicable upstream licensing and attribution.
+
+### [ATV Sports](https://atvsports.site/)
+Sports-focused digital platform with a website, Android app, and Telegram integration.
+
+## Skills & tools
+
+**Languages:** JavaScript, TypeScript, Python, Java, HTML, CSS  
+**Web:** React, responsive web development, REST API integration  
+**Android:** Android SDK, Android Studio, mobile UI development  
+**Backend & automation:** Telegram bots, aiogram, SQLite, Google Play Developer API  
+**Platforms & tools:** Git, GitHub, Firebase, Gradle, Render
+
+## Other areas I explore
+
+Android utilities and games, Telegram Mini Apps, HTML5 games, web platforms, and AI-assisted development experiments.
+
+## Connect
+
+- GitHub: [@akashplaypoint-dot](https://github.com/akashplaypoint-dot)
+- Website: [atvsports.site](https://atvsports.site/)
+- Telegram: [@qliker1](https://t.me/qliker1)
+
+<p align="center"><em>Keep building. Keep learning. Keep growing.</em></p>
