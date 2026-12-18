@@ -45,6 +45,14 @@ Sports-focused digital platform with a website, Android app, and Telegram integr
 
 Android utilities and games, Telegram Mini Apps, HTML5 games, web platforms, and AI-assisted development experiments.
 
+## About this repository
+
+This repository contains the GitHub profile README for `akashplaypoint-dot`; it is a profile/documentation project, not an application source tree. The repository currently contains only this README—there are no application manifests, build scripts, deployment configuration, or test suites here. Project capabilities and technical details above are profile summaries; consult each linked project's repository for its implementation and setup instructions.
+
+### Editing and publishing
+
+To update the profile text, edit `README.md` in this repository and commit the change to the default branch (`main`). GitHub uses this repository's README as the account profile README. No local runtime, dependency installation, build, or deployment step is defined or needed by the files in this repository. Contributions that correct profile details or improve the documentation are welcome; please keep project descriptions accurate and avoid adding credentials or other secrets.
+
 ## Connect
 
 - GitHub: [@akashplaypoint-dot](https://github.com/akashplaypoint-dot)
