@@ -41,17 +41,23 @@ Sports-focused digital platform with a website, Android app, and Telegram integr
 **Backend & automation:** Telegram bots, aiogram, SQLite, Google Play Developer API  
 **Platforms & tools:** Git, GitHub, Firebase, Gradle, Render
 
+## Animated technology stack
+
+<p align="center">
+  <img src="assets/tech-stack-icons/tech-stack.gif" alt="Looping animation of 3D-style JavaScript, TypeScript, Python, Java, HTML5, CSS3, React, Android, Telegram, SQLite, Firebase, GitHub, and Gradle tiles" width="900" />
+</p>
+
 ## Other areas I explore
 
 Android utilities and games, Telegram Mini Apps, HTML5 games, web platforms, and AI-assisted development experiments.
 
 ## About this repository
 
-This repository contains the GitHub profile README for `akashplaypoint-dot`; it is a profile/documentation project, not an application source tree. The repository currently contains only this README—there are no application manifests, build scripts, deployment configuration, or test suites here. Project capabilities and technical details above are profile summaries; consult each linked project's repository for its implementation and setup instructions.
+This repository contains the GitHub profile README and the local source/assets for its animated technology icons; it remains a profile/documentation project, not an application source tree. There are no application manifests, app build scripts, deployment configuration, or test suites here. To regenerate the animated GIF, follow `assets/tech-stack-icons/README.md`. Project capabilities and technical details above are profile summaries; consult each linked project's repository for its implementation and setup instructions.
 
 ### Editing and publishing
 
-To update the profile text, edit `README.md` in this repository and commit the change to the default branch (`main`). GitHub uses this repository's README as the account profile README. No local runtime, dependency installation, build, or deployment step is defined or needed by the files in this repository. Contributions that correct profile details or improve the documentation are welcome; please keep project descriptions accurate and avoid adding credentials or other secrets.
+To update the profile text, edit `README.md` in this repository and commit the change to the default branch (`main`). GitHub uses this repository's README as the account profile README. The animated GIF can be regenerated locally with the Python dependencies documented in `assets/tech-stack-icons/requirements.txt`; no application runtime or deployment is defined for this repository. Contributions that correct profile details or improve the documentation are welcome; please keep project descriptions accurate and avoid adding credentials or other secrets.
 
 ## Connect
 
