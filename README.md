@@ -21,7 +21,7 @@ I turn ideas into working digital products—from responsive web apps and Androi
 
 ## Selected projects
 
-### [SkyTube](https://www.skytube.site/) ([GitHub](https://github.com/akashplaypoint-dot/skytube))
+### [SkyTube](https://github.com/akashplaypoint-dot/skytube)
 Android media application with search, playback, playlists, download management, and a built-in browser. Built with Android, Gradle, Media3, and related Android libraries.
 
 ### [Galaxy War Payment Bot](https://github.com/akashplaypoint-dot/galaxy-war-payment-bot)
